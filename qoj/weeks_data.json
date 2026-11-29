@@ -318,5 +318,67 @@
         "url": "https://qoj.ac/problem/3047"
       }
     ]
+  },
+  "2026-11-29": {
+    "D": [
+      {
+        "id": "10108",
+        "name": "Divide the String",
+        "list": "D",
+        "source": "The 2nd Universal Cup Finals",
+        "tags": [],
+        "url": "https://qoj.ac/problem/10108"
+      },
+      {
+        "id": "1963",
+        "name": "Squid Game",
+        "list": "D",
+        "source": "Seoul Regional 2021 · Moscow International Workshops 2021 Day 4",
+        "tags": [],
+        "url": "https://qoj.ac/problem/1963"
+      },
+      {
+        "id": "2836",
+        "name": "Permutation Pattern",
+        "list": "D",
+        "source": "CCPC Final 2020",
+        "tags": [],
+        "url": "https://qoj.ac/problem/2836"
+      },
+      {
+        "id": "2544",
+        "name": "Flatland Currency",
+        "list": "D",
+        "source": "Petrozavodsk Winter 2022 Day 1",
+        "tags": [],
+        "url": "https://qoj.ac/problem/2544"
+      }
+    ],
+    "C": [
+      {
+        "id": "7665",
+        "name": "Baggage",
+        "list": "C",
+        "source": "World Finals 2014",
+        "tags": [],
+        "url": "https://qoj.ac/problem/7665"
+      },
+      {
+        "id": "2672",
+        "name": "Rectangles",
+        "list": "C",
+        "source": "IOI 2019 Day 1",
+        "tags": [],
+        "url": "https://qoj.ac/problem/2672"
+      },
+      {
+        "id": "8938",
+        "name": "Crawling on a Tree",
+        "list": "C",
+        "source": "Zhejiang Provincial 2024",
+        "tags": [],
+        "url": "https://qoj.ac/problem/8938"
+      }
+    ]
   }
 }
