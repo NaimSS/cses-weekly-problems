@@ -380,5 +380,71 @@
         "url": "https://qoj.ac/problem/8938"
       }
     ]
+  },
+  "2026-12-06": {
+    "D": [
+      {
+        "id": "1643",
+        "name": "Archeologists",
+        "list": "D",
+        "source": "SEERC 2020",
+        "tags": [],
+        "url": "https://qoj.ac/problem/1643"
+      },
+      {
+        "id": "5042",
+        "name": "Flow",
+        "list": "D",
+        "source": "EC-Final 2019",
+        "tags": [],
+        "url": "https://qoj.ac/problem/5042"
+      },
+      {
+        "id": "141",
+        "name": "8 染色",
+        "list": "D",
+        "source": "",
+        "tags": [
+          "Communication"
+        ],
+        "url": "https://qoj.ac/problem/141"
+      },
+      {
+        "id": "2376",
+        "name": "Game on a Tree",
+        "list": "D",
+        "source": "SEERC 2019",
+        "tags": [],
+        "url": "https://qoj.ac/problem/2376"
+      }
+    ],
+    "C": [
+      {
+        "id": "6415",
+        "name": "Classical Minimization Problem",
+        "list": "C",
+        "source": "Petrozavodsk Winter 2023 Day 7",
+        "tags": [],
+        "url": "https://qoj.ac/problem/6415"
+      },
+      {
+        "id": "9729",
+        "name": "Dividing Sequence",
+        "list": "C",
+        "source": "Hangzhou Regional 2024",
+        "tags": [],
+        "url": "https://qoj.ac/problem/9729"
+      },
+      {
+        "id": "4306",
+        "name": "Guess Matrix",
+        "list": "C",
+        "source": "Moscow International Workshops 2018 Day 7",
+        "tags": [
+          "Interactive"
+        ],
+        "url": "https://qoj.ac/problem/4306"
+      }
+    ]
   }
 }
