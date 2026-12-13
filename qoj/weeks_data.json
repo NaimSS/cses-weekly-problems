@@ -446,5 +446,67 @@
         "url": "https://qoj.ac/problem/4306"
       }
     ]
+  },
+  "2026-12-13": {
+    "D": [
+      {
+        "id": "1877",
+        "name": "Matryoshka Dolls",
+        "list": "D",
+        "source": "Petrozavodsk Summer 2021 Day 7",
+        "tags": [],
+        "url": "https://qoj.ac/problem/1877"
+      },
+      {
+        "id": "4220",
+        "name": "Joining Points",
+        "list": "D",
+        "source": "RuCode 2020 Division A+B Championship",
+        "tags": [],
+        "url": "https://qoj.ac/problem/4220"
+      },
+      {
+        "id": "2617",
+        "name": "Browsing the Collection",
+        "list": "D",
+        "source": "Petrozavodsk Winter 2022 Day 7 · Gennady Korotkevich Contest",
+        "tags": [],
+        "url": "https://qoj.ac/problem/2617"
+      },
+      {
+        "id": "10110",
+        "name": "Not Another Constructive Problem",
+        "list": "D",
+        "source": "The 2nd Universal Cup Finals",
+        "tags": [],
+        "url": "https://qoj.ac/problem/10110"
+      }
+    ],
+    "C": [
+      {
+        "id": "7756",
+        "name": "Omniscia Spares None",
+        "list": "C",
+        "source": "",
+        "tags": [],
+        "url": "https://qoj.ac/problem/7756"
+      },
+      {
+        "id": "10009",
+        "name": "Joy Of Sleep",
+        "list": "C",
+        "source": "Petrozavodsk Summer 2024 Day 2 · 2023 KAIST ICPC Mock Competition",
+        "tags": [],
+        "url": "https://qoj.ac/problem/10009"
+      },
+      {
+        "id": "8351",
+        "name": "Ruin the legend",
+        "list": "C",
+        "source": "",
+        "tags": [],
+        "url": "https://qoj.ac/problem/8351"
+      }
+    ]
   }
 }
