@@ -2,11 +2,11 @@ name: QOJ Weekly Picks
 
 on:
   schedule:
-    - cron: '15 6 * * 0'  # every Sunday at 06:15 UTC (offset from weekly.yml)
+    - cron: '15 6 * * 0'  # every Sunday at 06:15 UTC
   workflow_dispatch:        # allow manual runs
 
 concurrency:
-  group: weekly-picks-push   # shared by weekly.yml and qoj-weekly.yml so their pushes don't race
+  group: weekly-picks-push   # serializes runs so pushes don't race
   cancel-in-progress: false  # let the first run finish; don't drop scheduled work
 
 permissions:

@@ -80,8 +80,7 @@ Dark theme CSS variables used across all pages:
 
 ## GitHub Actions
 
-Runs every Sunday 06:00 UTC → picks new week → commits `weeks/` and `index.html`.
-Workflow: `.github/workflows/weekly.yml`
+The CSES weekly workflow was removed: the Easy pool (ranks 251–400) ran out of unpicked problems. CSES pages are now static; use `--rebuild-only` to regenerate them. Only the QOJ workflow still runs.
 
 ## QOJ Premier Weekly (`qoj/`)
 
